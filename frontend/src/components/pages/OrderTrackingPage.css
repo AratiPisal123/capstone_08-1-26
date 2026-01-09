@@ -1,0 +1,267 @@
+.order-tracking-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.order-tracking-page h2 {
+  margin: 0 0 30px 0;
+  font-size: 2rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.tracking-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+.status-btn {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.status-btn:hover {
+  border-color: #007bff;
+  background: #f8f9fa;
+}
+
+.status-btn.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.tracking-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tracking-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s;
+}
+
+.tracking-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.tracking-left h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.tracking-left p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.status-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 10px 0;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+}
+
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ddd;
+  margin-bottom: 8px;
+  transition: all 0.2s;
+}
+
+.timeline-dot.active {
+  background: #007bff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.2);
+}
+
+.timeline-step span {
+  font-size: 0.75rem;
+  color: #666;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: calc(100% - 12px);
+  height: 2px;
+  background: #ddd;
+  z-index: -1;
+}
+
+.tracking-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.status {
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.track-btn, .repeat-btn {
+  padding: 8px 16px;
+  border: 1px solid #007bff;
+  background: white;
+  color: #007bff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.track-btn:hover, .repeat-btn:hover:not(:disabled) {
+  background: #007bff;
+  color: white;
+}
+
+.repeat-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #ccc;
+  color: #ccc;
+}
+
+.note {
+  font-size: 0.8rem;
+  color: #666;
+  text-align: right;
+  margin: 0;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border: 2px dashed #ddd;
+  border-radius: 12px;
+}
+
+.no-orders p {
+  margin: 0 0 20px 0;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.shop-now-btn {
+  padding: 12px 24px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.shop-now-btn:hover {
+  background: #0056b3;
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .tracking-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .search-input {
+    margin-bottom: 10px;
+  }
+  
+  .status-btn {
+    flex: 1;
+    text-align: center;
+  }
+  
+  .tracking-item {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .tracking-middle {
+    order: 3;
+  }
+  
+  .tracking-right {
+    align-items: stretch;
+    flex-direction: row;
+    justify-content: space-between;
+    order: 2;
+  }
+  
+  .status-timeline {
+    justify-content: space-around;
+    padding: 20px 0;
+  }
+  
+  .timeline-step span {
+    font-size: 0.7rem;
+  }
+}
